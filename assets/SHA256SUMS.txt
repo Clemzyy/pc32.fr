@@ -1,8 +1,8 @@
 InforMagicien - logiciels pour Windows (téléassistance et CapTure)
-Vérification effectuée le 18 décembre 2026
+Vérification effectuée le 23 décembre 2026
 
 Les empreintes SHA-256 permettent de vérifier que les fichiers téléchargés
 n'ont pas été modifiés.
 
-CB5E0C5115EBB842ED890B098D999478518268368D291BEC7B21ED5085DFAE9D *Assistance-InforMagicien.exe
+92F89C97E4BA0EA379D4199A5C52B6A0FFC33112B8C81D5C397F6DAAC901DCB6 *Assistance-InforMagicien.exe
 FF38E535BF382DEA622B9C81F22C34FB993E1CEC8C4563F0FC3FFE0DA3BC9316 *CapTure-installateur.exe
